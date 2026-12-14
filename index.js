@@ -28,7 +28,7 @@ const server = http.createServer((req, res) => {
     res.end('ok');
   } else if (url.pathname === '/sub') {
     const links = [
-      vlessLink(US_HOST, '美国加利福尼亚机房'),
+      vlessLink(US_HOST, '美国俄勒冈机房'),
       vlessLink(SG_HOST, '新加坡机房'),
     ].join('\n');
     res.writeHead(200, { 'Content-Type': 'text/plain' });
