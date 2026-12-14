@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"},"main":"index.js","name":"railway-web-app","private":true,"scripts":{"start":"node index.js"},"version":"1.0.0"}
